@@ -16,41 +16,4 @@ Our project is intended to be a useful application, that will allow for input of
 * Compare teams against each other(i.e. ranked labs)
 
 ***
-
-# Breakdown
-
-## Player Object
-* Store Name
-* Store Number
-* Store Offensive "Rank"
-* Store Defensive "Rank"
-
-* Have functions to read/return/change data
-* Contain overloaded constructors
-
-## Team Object
-* Contains an Array of Players
-* Tracks wins/losses
-* Tracks games played
-
-***
-
-## Saving
-### Player
-* Save player data in a way it can be looked through
-
-### Team
-* Save the list of players, maybe reference to player files.
-
-## Loading 
-### Player
-* Create a player, and fill with data from file
-
-### Team
-* Create a team with and fill with the players
-
-***
-## Algorithms
-* Balance skilled players around weaker players
-* For Football, look at field position in relation to downs, scores, which players are on the field and time left
  
