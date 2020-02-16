@@ -1,4 +1,4 @@
-![](https://imgur.com/a/1xA0zUD)
+![](https://imgur.com/VEQSCVn)
 # Project Summary
 Our project is intended to be a useful application, that will allow for input of player data, the ability to create teams, include saving and loading functionality and use algorithms to weight and generate batting orders, shift lineups and play calls based off the players stats. The sports that will initially be included in the project will be Baseball, Hockey, and Football(American). 
 
